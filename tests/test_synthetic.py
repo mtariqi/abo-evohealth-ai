@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : abo-evohealth-ai
+# File        : tests/test_synthetic.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 import pandas as pd
 import pytest
 

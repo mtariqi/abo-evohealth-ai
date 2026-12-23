@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : abo-evohealth-ai
+# File        : src/abo_evohealth/cli.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Command-line entry point."""
 
 from __future__ import annotations

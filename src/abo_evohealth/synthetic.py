@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : abo-evohealth-ai
+# File        : src/abo_evohealth/synthetic.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Generate synthetic, non-clinical data for software demonstrations."""
 
 from __future__ import annotations
