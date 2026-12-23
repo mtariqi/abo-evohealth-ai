@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : abo-evohealth-ai
+# File        : tests/test_modeling.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 from abo_evohealth.modeling import MODEL_FEATURES, evaluate_nested_models
 from abo_evohealth.synthetic import generate_synthetic_cohort
 
